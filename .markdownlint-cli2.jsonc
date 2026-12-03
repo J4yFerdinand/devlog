@@ -1,0 +1,5 @@
+{
+	"ignores": [
+    "templates/entry-template-automated.md"
+  ]
+}
