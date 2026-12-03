@@ -19,7 +19,7 @@ A collection of projects currently being developed or maintained.
 
 | Project | Description | Status |
 |---|---|---|
-| API Status Monitor | HTTP API availability and response-time monitoring application | Portfolio Polish |
+| API Status Monitor | HTTP API availability and response-time monitoring application | Portfolio-ready · Deployment paused |
 
 ## Development Log
 
