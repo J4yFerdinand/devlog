@@ -8,7 +8,7 @@ Each project entry provides an overview of its objectives, development progress,
 
 | Project | Description | Status |
 |---|---|---|
-| API Status Monitor | HTTP API availability and response-time monitoring application | Portfolio Polish |
+| API Status Monitor | HTTP API availability and response-time monitoring application | Portfolio-ready · Deployment paused |
 
 ## Documentation Structure
 
