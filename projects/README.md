@@ -9,6 +9,7 @@ Each project entry provides an overview of its objectives, development progress,
 | Project | Description | Status |
 |---|---|---|
 | API Status Monitor | HTTP API availability and response-time monitoring application | Portfolio-ready · Deployment paused |
+| Analytics Dashboard | Frontend analytics dashboard for visualizing users, sessions, traffic sources, and content performance | In Development |
 
 ## Documentation Structure
 
