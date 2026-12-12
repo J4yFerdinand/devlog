@@ -18,8 +18,9 @@ if (!slug) {
 }
 
 const date = tp.date.now("YYYY-MM-DD");
+const time = tp.date.now("HHmmss");
 const year = tp.date.now("YYYY");
-const filename = `${date}-${slug}`;
+const filename = `${date}-${time}-${slug}`;
 
 await tp.file.move(`entries/${year}/${filename}`);
 -%>
