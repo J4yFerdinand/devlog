@@ -1,7 +1,7 @@
 # Analytics Dashboard - Dashboard State Management
 
 **Date:** 2026-12-30
-**Project:** [Analytics Dashboard](../../projects/analytics-dashboard.md)  
+**Project:** [Analytics Dashboard](../../projects/analytics-dashboard.md)
 **Category:** Development
 
 ## Overview
